@@ -1,7 +1,26 @@
-# Wiki del proyecto SARA
+# openSARA
 
-Géminis ahora SARA es el nombre del código base del proyecto del Sistema de Gestión Académica en la Universidad Distrital Francisco José de Caldas, el cual tiene como objetivo: Soportar los procesos académico-administrativos de entidades relacionadas con el dominio de la prestación de servicios educativos.
+Descripción
+-----------------
 
-***
-El código base se distribuye bajo licencia Eclipse Public License o GPL. Los diferentes plugins se distribuyen de conformidad a la licencia definida por sus autores. Se recomienda la inclusión de bibliotecas y plugins compatibles con la licencia del código base.
+openSARA, Sistema para la Articulación Rápida de Aplicaciones (System for Addressing the Rapid development of Applications),
+es un marco de trabajo para el desarrollo de aplicaciones orientadas a la web.
 
+Está escrito en lenguaje PHP y propende por una arquitectura centrada en el patrón Frontera - Control - Entidad.
+
+Instalación
+-----------------
+openSARA requiere para su funcionamiento un servidor web, preferiblemente Apache HTTP (con soporte para PHP), un motor de bases de datos - 
+soporta PostgreSQL, MySQL, Oracle o cualquier otra a través de PDO (PHP Data Objects).
+
+Aspectos de seguridad
+-----------------------------------
+Se recomienda que el acceso a las carpetas de openSARA sea deshabilitado desde la configuración del servidor web.
+
+Derechos de Autor
+------------------
+openSARA is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either
+version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
